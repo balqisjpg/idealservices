@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> IDEAL House Cleaning Services </title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/gif" href="icon.gif">
+</head>
+
+<body>
+
+<header>
+	<div class="logo">
+    <a href="index.html">
+        <img src="logo.png"
+             alt="IDEAL House Cleaning Services">
+    </a>
+</div>
+
+<nav>
+	<ul>
+	<li><a href="index.html" class="active">Home</a></li>
+	<li><a href="background.html">About Us</a></li>
+	<li><a href="services.html">Services</a></li>
+	<li><a href="showcase.html">Showcase</a></li>
+	<li><a href="contact.html">Contact Us</a></li>
+	<li><a href="feedback.html">Feedback</a></li>
+	</ul>
+</nav>
+<!-- DATE AND TIME -->
+<div class="datetime">
+
+    <div id="currentDate"></div>
+
+    <div id="currentTime"></div>
+
+</div>
+</header>
+
+<section class="hero">
+	<div class="hero-content">
+	<h4> WELCOME TO IDEAL HOUSE CLEANING SERVICES</h4>
+	<h1> A Cleaner Home, 
+		<span> An Ideal House,</span>
+		<span> A Happier Life.</span></h1>
+	<p>
+	We provide reliable, top-notch house cleaning so you can come home to the fresh, spotless, and comfortable space you've always dreamed of.</p>
+	
+	<a href="services.html" class="btn">
+	Explore Our Services
+	</a> </div>
+
+	<div class="hero-image">
+    		<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+		alt="Beautiful clean living room">
+</div>
+</section>
+
+<section class="about">
+
+	<div class="section-title">
+		<h2>Who We Are</h2>
+	<p>
+	Your trusted partner in creating cleaner and healthier living spaces.
+	</p> </div>
+
+	<div class="about-content">
+	<div class="about-image">
+		<img src="logoideal.png"
+		<alt="Clean Home Interior"> </div>
+
+	<div class="about-text">
+	<h3> Create Spotless Spaces</h3>
+	<p>
+	IDEAL House Cleaning Services is dedicated to provide high-quality house cleaning services for individuals who value cleanliness and comfort. </p>
+	<p>
+	Our goal is to create a clean, fresh, and enjoyable spaces for our clients.</p>
+
+	<a href="background.html" class="btn">
+	Learn More
+	</a> </div></div>
+</section>
+
+<section class="services">
+	<div class="section-title">
+	<h2>Our Services</h2>
+	<p>
+	We offer different cleaning solutions in accordance to your household needs.
+	</p></div>
+
+	<div class="service-container">
+	<div class="service-card">
+		<img src="basiccleaning.jpg"
+		alt="Basic Cleaning Package">
+	<h3>Basic House Cleaning</h3>
+	<p>Sweeping, mopping dusting, and general household tidying.</p></div>
+
+	<div class="service-card">
+		<img src="deepcleaning.jpg"
+		alt="Deep Cleaning Package">
+	<h3>Deep Cleaning</h3>
+	<p>Thorough cleaning of kitchens, bathrooms, and hard-to-reach areas that build up for months. </p></div>
+
+	<div class="service-card">
+		<img src="premiumcleaning.jpg"
+		alt="Premium Home Cleaning">
+	<h3>Premium Cleaning Package</h3>
+	<p>A detailed cleaning service around the house for a fresh and comfortable home. </p></div> </div>
+
+	<div class="center">
+	<a href="services.html" class="btn">
+		View All Our Services
+	</a></div>
+</section>
+
+<section class="why-us">
+	<h2>Why Choose IDEAL?</h2>
+	<div class="why-container">
+
+	<div>
+	<h3>✓ Reliable Service</h3>
+	<p>We highly value your time and needs.</p>
+	</div>
+	
+	<div>
+	<h3>✓ Affordable Pricing</h3>
+	<p>Different cleaning packages to suit different budgets.</p>
+	</div>
+
+	<div>
+	<h3>✓ Quality Cleaning</h3>
+	<p>We constantly pay attention to the cleanliness of every corner in your house.</p>
+	</div></div>
+</section>
+
+<section class="contact-banner">
+	<h2>Ready for an IDEAL House?</h2>
+	<p>Let us take care of your cleaning needs.
+	Contact us today! </p>
+<a href="contact.html" class="btn">
+	Contact Us
+</a>
+</section>
+
+<!-- BACKGROUND MUSIC PLAYER -->
+
+<div class="music-player">
+<audio id="backgroundMusic" loop>
+	<source src="ideal.mp3"
+		type="audio/mpeg">
+	</audio>
+<button id="musicToggle"
+	class="music-button"
+	onclick="toggleMusic()">
+<span id="musicIcon">▶</span>
+<span id="musicText">Play Music</span>
+</button></div>
+
+<!--Footer-->
+<footer>
+	<h2> IDEAL HOUSE CLEANING SERVICES</h2>
+	<p> A Cleaner Home, An Ideal House, A Happier Life.</p>
+
+	<div class="footer-links">
+		<a href="background.html">About Us</a>
+		<a href="services.html">Services</a>
+		<a href="showcase.html">Showcase</a>
+		<a href="contact.html">Contact Us</a>
+		<a href="feedback.html">Feedback</a>
+	</div>
+
+	<p class="copyright">
+	© 2026 IDEAL Services. Developed by Nur Balqis, Sharifah Aleesha, Nina Yasmin. All rights reserved.</p>
+	<p>The website is developed to fulfill the requirement of IMD318.</p>
+</footer>
+</footer>
+
+<script>
+
+// BACKGROUND MUSIC FUNCTION
+
+const backgroundMusic =
+    document.getElementById("backgroundMusic");
+
+const musicToggle =
+    document.getElementById("musicToggle");
+
+const musicIcon =
+    document.getElementById("musicIcon");
+
+const musicText =
+    document.getElementById("musicText");
+
+
+async function toggleMusic() {
+
+    if (backgroundMusic.paused) {
+
+        try {
+
+            await backgroundMusic.play();
+
+            musicIcon.textContent = "Ⅱ";
+            musicText.textContent = "Pause Music";
+
+            musicToggle.setAttribute("aria-pressed", "true");
+
+        } catch (error) {
+
+            musicText.textContent = "Try Again";
+
+        }
+
+    } else {
+
+        backgroundMusic.pause();
+
+        musicIcon.textContent = "▶";
+        musicText.textContent = "Play Music";
+
+        musicToggle.setAttribute("aria-pressed", "false");
+    }
+} </script>
+
+
+<script>
+// LIVE DATE AND TIME
+
+function updateDateTime() {
+
+    const now = new Date();
+
+    const date = now.toLocaleDateString("en-MY", {
+        timeZone: "Asia/Kuching",
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+    });
+
+    const time = now.toLocaleTimeString("en-MY", {
+        timeZone: "Asia/Kuching",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+    });
+
+    document.getElementById("currentDate").textContent = date;
+
+    document.getElementById("currentTime").textContent = time;
+}
+
+updateDateTime();
+
+setInterval(updateDateTime, 1000);
+</script>
+
+</body>
+</html>

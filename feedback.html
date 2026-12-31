@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Customer Feedback | IDEAL House Cleaning Services </title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/gif" href="icon.gif">
+
+<style>
+
+        /* FEEDBACK BANNER */
+        .feedback-banner {
+            background-image: url("feedback.jpg");
+        }
+
+        /* INTRODUCTION */
+        .feedback-intro {
+            text-align: center;
+            padding: 60px 8% 35px;
+        }
+
+        .feedback-intro p {
+            max-width: 700px;
+            margin: 15px auto;
+            color: #666;
+        }
+
+        /* CUSTOMER REVIEWS */
+        .reviews-section {
+            padding: 65px 8%;
+            background: #f8faf7;
+        }
+
+        .reviews-container {
+            max-width: 1100px;
+            margin: 40px auto 0;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .review-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            transition: transform 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .review-stars {
+            color: #e5a928;
+            font-size: 22px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .review-card h3 {
+            color: #315d43;
+            margin-bottom: 12px;
+        }
+
+        .review-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .review-author {
+            display: block;
+            margin-top: 20px;
+            color: #315d43;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .review-package {
+            display: inline-block;
+            margin-top: 8px;
+            background: #e8f0e9;
+            color: #315d43;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        /* FEEDBACK FORM SECTION */
+        .feedback-form-section {
+            padding: 75px 8%;
+            background: white;
+        }
+
+        .feedback-form-container {
+            max-width: 700px;
+            margin: 40px auto 0;
+            padding: 40px;
+            background: #f8faf7;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        }
+
+        .feedback-form-container label {
+            display: block;
+            color: #315d43;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .feedback-form-container input,
+        .feedback-form-container select,
+        .feedback-form-container textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 22px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            box-sizing: border-box;
+            background: white;
+        }
+
+        .feedback-form-container input:focus,
+        .feedback-form-container select:focus,
+        .feedback-form-container textarea:focus {
+            outline: none;
+            border-color: #315d43;
+        }
+
+        .feedback-form-container textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        /* STAR RATING */
+        .rating-container {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: flex-end;
+            margin-bottom: 22px;
+        }
+
+        .rating-container input {
+            display: none;
+        }
+
+        .rating-container label {
+            font-size: 35px;
+            color: #ccc;
+            cursor: pointer;
+            padding-right: 5px;
+            transition: color 0.2s;
+        }
+
+        .rating-container label:hover,
+        .rating-container label:hover ~ label,
+        .rating-container input:checked ~ label {
+            color: #e5a928;
+        }
+
+        .rating-description {
+            font-size: 13px;
+            color: #777;
+            margin-top: -12px;
+            margin-bottom: 22px;
+        }
+
+        /* SUBMIT BUTTON */
+        .feedback-submit {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 6px;
+            background: #315d43;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .feedback-submit:hover {
+            background: #244832;
+        }
+
+        /* SUCCESS MESSAGE */
+        .feedback-success {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: #e3f3e7;
+            color: #315d43;
+            border-radius: 6px;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .feedback-success.show {
+            display: block;
+        }
+
+        /* CLOSING SECTION */
+        .feedback-cta {
+    background: #eaf1eb;
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.feedback-cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.feedback-cta h2 {
+    color: #315d43;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.feedback-cta p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.feedback-cta-button {
+    display: inline-block;
+    background: #315d43;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.feedback-cta-button:hover {
+    background: #244832;
+    transform: translateY(-3px);
+}
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 850px) {
+
+            .reviews-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .reviews-container {
+                grid-template-columns: 1fr;
+            }
+
+            .feedback-form-container {
+                padding: 25px 20px;
+            }
+
+            .feedback-cta h2 {
+                font-size: 23px;
+            }
+
+        }
+/* FEEDBACK SUCCESS POPUP */
+
+.feedback-popup-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.feedback-popup-overlay.show {
+    display: flex;
+}
+
+.feedback-popup {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    animation: feedbackPopupAppear .3s ease;
+}
+
+.feedback-popup-icon {
+    width: 70px;
+    height: 70px;
+    background: #E5F1E7;
+    color: #315D43;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    margin: 0 auto 20px;
+}
+
+.feedback-popup h3 {
+    color: #315D43;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.feedback-popup p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.feedback-popup button {
+    background: #315D43;
+    color: white;
+    border: none;
+    padding: 13px 35px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.feedback-popup button:hover {
+    background: #244832;
+}
+
+@keyframes feedbackPopupAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}s
+    </style>
+</head>
+
+<body>
+
+<header>
+	<div class="logo">
+    <a href="index.html">
+        <img src="logo.png"
+             alt="IDEAL House Cleaning Services">
+    </a>
+</div>
+<nav>
+<ul>
+	<li><a href="index.html">Home</a></li>
+	<li><a href="background.html">About Us</a></li>
+	<li><a href="services.html">Services</a></li>
+	<li><a href="showcase.html">Showcase</a></li>
+	<li><a href="contact.html">Contact Us</a></li>
+	<li><a href="feedback.html" class="active">Feedback</a></li>
+</ul>
+</nav>
+<!-- DATE AND TIME -->
+<div class="datetime">
+
+    <div id="currentDate"></div>
+
+    <div id="currentTime"></div>
+
+</div>
+</header>
+
+<section class="inner-banner feedback-banner">
+<div class="inner-banner-content">
+	<h1>Your Feedback Matters</h1>
+	<p>Your experience helps us improve and deliver better cleaning services.</p>
+</div></section>
+
+<section class="feedback-intro">
+	<h2 class="section-title">We Value Your Experience</h2>
+	<p> At IDEAL House Cleaning Services, customer satisfaction is important to us. We appreciate your feedback, suggestions and comments as they help us continue improving our services. Check out the feedback and comments from our past customers!</p>
+</section>
+
+<section class="reviews-section">
+<div class="section-title">
+	<h2>What Our Customers Say</h2>
+	<p>Discover the experiences of customers who have chosen IDEAL.</p>
+</div>
+
+<div class="reviews-container">
+
+	<!-- REVIEW 1 -->
+<div class="review-card">
+<div class="review-stars">
+	★★★★★
+</div>
+	<h3>Love the staff!</h3>
+	<p>The service was alright. I booked the basic package cuz I was so busy with my work. I was satisfied with their services and the team were very professional and friendly.</p>
+
+<span class="review-author">
+	— m****n95_
+</span>
+<span class="review-package">
+	Basic Cleaning
+</span></div>
+
+
+	<!-- REVIEW 2 -->
+<div class="review-card">
+<div class="review-stars">
+	★★★
+</div>
+	<h3>Very satisfied with the result!</h3>
+	<p>Haven't been able to clean my house (especially bathrooms) for so long, so I booked the deep clean package and the overall process was great. Although, they ruined my toiletries arrangement but it's fine. Appreciate their details tho.</p>
+
+<span class="review-author">
+	— na****11.
+</span>
+<span class="review-package">
+	Deep Cleaning
+</span></div>
+
+
+	<!-- REVIEW 3 -->
+<div class="review-card">
+<div class="review-stars">
+	★★★★★
+</div>
+	<h3></h3>
+	<p>I was pleased with the cleaning duration cuz thought it will take a long time.Really recommend during the holidays!</p>
+
+<span class="review-author">
+	— j****75_
+</span>
+<span class="review-package">
+	Premium Cleaning
+</span>
+</div></div>
+</section>
+
+<!-- FEEDBACK FORM -->
+<section class="feedback-form-section">
+<div class="section-title">
+
+	<h2>Share Your Feedback</h2>
+	<p>Tell us about your experience. We would love to hear from you!</p>
+</div>
+<div class="feedback-form-container">
+<form id="feedbackForm">
+
+<!-- CUSTOMER NAME -->
+<label for="customerName">
+	Your Name
+</label>
+<input
+	type="text" id="customerName" placeholder="Enter your name" required>
+
+<!-- EMAIL -->
+<label for="customerEmail">
+	Email Address
+</label>
+
+<input
+	type="email" id="customerEmail" placeholder="Enter your email address" required>
+
+<!-- CLEANING PACKAGE -->
+<label for="cleaningPackage">
+	Cleaning Package
+</label>
+
+<select id="cleaningPackage" required>
+<option value="">
+	Select a cleaning package
+</option>
+
+<option value="Basic Cleaning">
+	Basic Cleaning
+</option>
+
+<option value="Deep Cleaning">
+	Deep Cleaning
+</option>
+
+<option value="Premium Cleaning">
+	Premium Cleaning
+</option></select>
+
+<!-- STAR RATING -->
+<label>
+	Rate Your Experience
+</label>
+
+<div class="rating-container">
+
+<input type="radio" id="star5"
+	name="rating" value="5" required>
+<label for="star5">★</label>
+<input type="radio" id="star4"
+	name="rating" value="4">
+<label for="star4">★</label>
+<input type="radio" id="star3"
+	name="rating" value="3">
+<label for="star3">★</label>
+<input type="radio" id="star2"
+	name="rating" value="2">
+<label for="star2">★</label>
+<input type="radio" id="star1"
+	name="rating" value="1">
+<label for="star1">★</label>
+</div>
+
+<p class="rating-description">
+	Select between 1 and 5 stars.</p>
+
+<!-- COMMENTS -->
+<label for="customerMessage">
+	Your Comments
+</label>
+
+<textarea
+	id="customerMessage" placeholder="Share your experience with us..."required></textarea>
+
+<!-- SUBMIT BUTTON -->
+<button type="submit" class="feedback-submit">
+	Submit Feedback
+</button>
+
+</form></div>
+</section>
+<!-- FEEDBACK SUCCESS POPUP -->
+
+<div class="feedback-popup-overlay" id="feedbackPopup">
+<div class="feedback-popup">
+
+<div class="feedback-popup-icon">
+	<i class="fa-solid fa-check"></i>
+</div>
+
+	<h3>Thank You!</h3>
+
+	<p>
+            Your feedback has been sent.
+            We appreciate you taking the time
+            to share your experience with IDEAL
+            House Cleaning Services.</p>
+
+<button onclick="closeFeedbackPopup()">
+	CLOSE
+</button>
+</div></div>
+
+<!-- CLOSING SECTION -->
+<section class="feedback-cta">
+<div class="feedback-cta-content">
+	<h2>Your Voice Makes a Difference</h2>
+	<p>Thank you for choosing IDEAL House Cleaning Services.
+	Your feedback helps us create better cleaning experiences.</p>
+
+<a href="https://www.instagram.com/accounts/login/?hl=en"class="feedback-cta-button">
+	Get in Touch</a>
+</div></section>
+
+<!-- BACKGROUND MUSIC PLAYER -->
+
+<div class="music-player">
+<audio id="backgroundMusic" loop>
+	<source src="ideal.mp3"
+		type="audio/mpeg">
+	</audio>
+<button id="musicToggle"
+	class="music-button"
+	onclick="toggleMusic()">
+<span id="musicIcon">▶</span>
+<span id="musicText">Play Music</span>
+</button></div>
+
+<!--Footer-->
+<footer>
+	<h2> IDEAL HOUSE CLEANING SERVICES</h2>
+	<p> A Cleaner Home, An Ideal House, A Happier Life.</p>
+
+	<div class="footer-links">
+		<a href="index.html">Home</a>
+		<a href="background.html">About Us</a>
+		<a href="services.html">Services</a>
+		<a href="contact.html">Contact Us</a>
+		<a href="Showcase.html">Showcase</a>
+	</div>
+
+	<p class="copyright">
+	© 2026 IDEAL Services. Developed by Nur Balqis, Sharifah Aleesha, Nina Yasmin. All rights reserved.</p>
+	<p>The website is developed to fulfill the requirement of IMD318.</p>
+</footer>
+
+<script>
+// BACKGROUND MUSIC FUNCTION
+
+const backgroundMusic =
+    document.getElementById("backgroundMusic");
+
+const musicToggle =
+    document.getElementById("musicToggle");
+
+const musicIcon =
+    document.getElementById("musicIcon");
+
+const musicText =
+    document.getElementById("musicText");
+
+
+async function toggleMusic() {
+
+    if (backgroundMusic.paused) {
+
+        try {
+
+            await backgroundMusic.play();
+
+            musicIcon.textContent = "Ⅱ";
+            musicText.textContent = "Pause Music";
+
+            musicToggle.setAttribute("aria-pressed", "true");
+
+        } catch (error) {
+
+            musicText.textContent = "Try Again";
+
+        }
+
+    } else {
+
+        backgroundMusic.pause();
+
+        musicIcon.textContent = "▶";
+        musicText.textContent = "Play Music";
+
+        musicToggle.setAttribute("aria-pressed", "false");
+    }
+} </script>
+
+<script>
+// LIVE DATE AND TIME
+
+function updateDateTime() {
+
+    const now = new Date();
+
+    const date = now.toLocaleDateString("en-MY", {
+        timeZone: "Asia/Kuching",
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+    });
+
+    const time = now.toLocaleTimeString("en-MY", {
+        timeZone: "Asia/Kuching",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+    });
+
+    document.getElementById("currentDate").textContent = date;
+
+    document.getElementById("currentTime").textContent = time;
+}
+
+updateDateTime();
+
+setInterval(updateDateTime, 1000);
+</script>
+
+<script>
+// FEEDBACK SUCCESS POPUP
+
+const feedbackForm =
+    document.getElementById("feedbackForm");
+
+const feedbackPopup =
+    document.getElementById("feedbackPopup");
+
+feedbackForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    // Show success popup
+    feedbackPopup.classList.add("show");
+
+    // Clear the form
+    feedbackForm.reset();
+
+});
+
+function closeFeedbackPopup() {
+
+    feedbackPopup.classList.remove("show");
+
+}
+
+// Close popup when clicking outside
+
+feedbackPopup.addEventListener("click", function(event) {
+
+    if (event.target === feedbackPopup) {
+        closeFeedbackPopup();
+    }
+
+});
+
+// Close popup using Escape key
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeFeedbackPopup();
+    }
+
+});
+</script>
+</body>
+</html>

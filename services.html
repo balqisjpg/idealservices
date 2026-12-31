@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Our Services | IDEAL House Cleaning Services </title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/gif" href="icon.gif">
+
+<style>
+	.services-intro {
+	max-width: 850px;
+	margin: auto;
+	padding: 55px 7% 35px;
+	text-align: center; }
+
+	.services-intro p {
+            line-height: 1.9;
+            color: #555;
+        }
+
+        /* PACKAGE CARDS */
+        .all-services {
+            padding: 45px 7% 70px;
+            background: #F5F8F4;
+        }
+
+        .package-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1200px;
+            margin: 35px auto 0;
+        }
+
+        .package-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px 25px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s;
+        }
+
+        .package-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .package-card h3 {
+            color: #164B35;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .package-card .package-description {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+
+        .package-card ul {
+            padding-left: 20px;
+            line-height: 1.9;
+            color: #444;
+            flex-grow: 1;
+        }
+
+        .package-label {
+            display: inline-block;
+            background: #EAF3EC;
+            color: #164B35;
+            padding: 6px 13px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin-bottom: 15px;
+            width: fit-content;
+        }
+
+        .package-button {
+            display: inline-block;
+            text-align: center;
+            background: linear-gradient(135deg, #164B35, #43815B);
+            color: white;
+            text-decoration: none;
+            padding: 13px 20px;
+            border-radius: 7px;
+            margin-top: 25px;
+            transition: 0.3s;
+        }
+
+        .package-button:hover {
+            background: #103C2B;
+        }
+
+        /* PROPERTY SIZE */
+        .property-section {
+            padding: 70px 7%;
+            text-align: center;
+        }
+
+        .property-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1200px;
+            margin: 35px auto;
+        }
+
+        .property-card {
+            padding: 25px 18px;
+            background: #F5F8F4;
+            border-radius: 12px;
+            border-bottom: 4px solid #43815B;
+        }
+
+        .property-card h3 {
+            color: #164B35;
+            margin-bottom: 10px;
+        }
+
+        .property-card p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        /* PRICING */
+        .pricing-section {
+            padding: 70px 7%;
+            background: #F5F8F4;
+        }
+
+        .pricing-section .section-title {
+            text-align: center;
+        }
+
+        .pricing-note {
+            text-align: center;
+            color: #666;
+            margin: 15px auto 30px;
+            max-width: 750px;
+            line-height: 1.8;
+        }
+
+        .pricing-table-container {
+            max-width: 1000px;
+            margin: auto;
+            overflow-x: auto;
+        }
+
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .pricing-table th,
+        .pricing-table td {
+            padding: 17px 20px;
+            text-align: center;
+            border: 1px solid #E1E8E1;
+        }
+
+        .pricing-table th {
+            background: #164B35;
+            color: white;
+        }
+
+        .pricing-table td:first-child {
+            font-weight: bold;
+            color: #164B35;
+        }
+
+        .pricing-table tr:nth-child(even) {
+            background: #F8FBF7;
+        }
+
+        .custom-price {
+            color: #43815B;
+            font-weight: bold;
+        }
+
+        /* BOOKING FREQUENCY */
+        .frequency-section {
+            padding: 70px 7%;
+            text-align: center;
+        }
+
+        .frequency-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            max-width: 1100px;
+            margin: 35px auto 0;
+        }
+
+        .frequency-card {
+            padding: 28px 22px;
+            background: #F5F8F4;
+            border-radius: 12px;
+            text-align: left;
+        }
+
+        .frequency-card h3 {
+            color: #164B35;
+            margin-bottom: 12px;
+        }
+
+        .frequency-card p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .frequency-card ul {
+            padding-left: 20px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* SERVICE INCLUSIONS */
+        .inclusions-section {
+            padding: 70px 7%;
+            background: #F5F8F4;
+        }
+
+        .inclusions-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: 35px auto 0;
+        }
+
+        .inclusion-card {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+        }
+
+        .inclusion-card h3 {
+            color: #164B35;
+            margin-bottom: 15px;
+        }
+
+        .inclusion-card ul {
+            padding-left: 20px;
+            line-height: 1.9;
+            color: #555;
+        }
+
+        .service-reminder {
+            max-width: 1000px;
+            margin: 30px auto 0;
+            text-align: center;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        /* SERVICE ENQUIRY BANNER */
+        .service-enquiry {
+            padding: 70px 7%;
+            text-align: center;
+            background: linear-gradient(135deg, #164B35, #43815B);
+        }
+
+        .service-enquiry h2 {
+            color: white;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .service-enquiry p {
+            color: #E2EFE6;
+            max-width: 650px;
+            margin: 0 auto 25px;
+            line-height: 1.8;
+        }
+
+        .service-enquiry .package-button {
+            background: white;
+            color: #164B35;
+        }
+
+        .service-enquiry .package-button:hover {
+            background: #EAF4EC;
+        }
+	/* PACKAGE BOOKING FREQUENCY */
+
+.package-frequency {
+    background: #F5F8F4;
+    padding: 15px 18px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.package-frequency h4 {
+    color: #164B35;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.package-frequency ul {
+    padding-left: 20px;
+    color: #555;
+    line-height: 1.8;
+}
+
+
+/* BOOKING AND SERVICE SCHEDULE */
+
+.booking-schedule {
+    padding: 70px 7%;
+    background: #F5F8F4;
+    text-align: center;
+}
+
+.schedule-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: 35px auto 0;
+}
+
+.schedule-card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    border-top: 4px solid #43815B;
+    transition: 0.3s ease;
+}
+
+.schedule-card:hover {
+    transform: translateY(-5px);
+}
+
+.schedule-icon {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EAF3EC;
+    color: #164B35;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+.schedule-card h3 {
+    color: #164B35;
+    margin-bottom: 20px;
+    font-size: 19px;
+}
+
+.schedule-details {
+    color: #555;
+    line-height: 1.8;
+}
+
+.schedule-details p {
+    margin-bottom: 5px;
+}
+
+.schedule-details strong {
+    color: #164B35;
+}
+
+.schedule-note {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #777;
+}
+
+.schedule-reminder {
+    max-width: 850px;
+    margin: 30px auto 0;
+    color: #666;
+    line-height: 1.8;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .schedule-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .schedule-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* IMPROVED CLEANING PACKAGE CARDS */
+
+.all-services {
+    padding: 65px 7% 75px;
+    background: #F5F8F4;
+}
+
+.package-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    align-items: start;
+}
+
+.package-card {
+    background: white;
+    border-radius: 16px;
+    padding: 28px 25px;
+    border: 1px solid #E2EAE2;
+    border-top: 5px solid #43815B;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+}
+
+.package-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+/* PACKAGE LABEL */
+
+.package-label {
+    display: inline-block;
+    background: #EAF3EC;
+    color: #315D43;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.7px;
+    width: fit-content;
+    margin-bottom: 18px;
+}
+
+/* PACKAGE HEADING */
+
+.package-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.package-heading h3 {
+    color: #164B35;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.package-number {
+    color: #C5D7C8;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+
+.package-description {
+    color: #666;
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.package-best {
+    color: #555;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* PACKAGE HIGHLIGHTS */
+
+.package-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.package-highlights span {
+    background: #F1F6F1;
+    color: #315D43;
+    padding: 7px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* EXPANDABLE DETAILS */
+
+.package-details {
+    border-top: 1px solid #E4EAE4;
+    border-bottom: 1px solid #E4EAE4;
+    margin-top: 5px;
+}
+
+.package-details summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    color: #315D43;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+.package-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.package-details summary span {
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+
+.package-details[open] summary span {
+    transform: rotate(45deg);
+}
+
+.package-expanded {
+    padding: 5px 0 18px;
+    animation: packageReveal 0.3s ease;
+}
+
+@keyframes packageReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.package-expanded h4 {
+    color: #164B35;
+    font-size: 14px;
+    margin: 12px 0 8px;
+}
+
+.package-expanded ul {
+    padding-left: 20px;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* FREQUENCY TAGS */
+
+.frequency-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.frequency-tags span {
+    background: #EAF3EC;
+    color: #315D43;
+    border-radius: 20px;
+    padding: 6px 11px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* BOOKING BUTTON */
+
+.package-card .package-button {
+    display: block;
+    margin-top: 22px;
+    text-align: center;
+    border-radius: 8px;
+    padding: 13px 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* FEATURED DEEP CLEANING CARD */
+
+.featured-package {
+    border-top-color: #164B35;
+    box-shadow: 0 8px 24px rgba(22,75,53,0.12);
+}
+
+/* PACKAGE NOTE */
+
+.package-note {
+    text-align: center;
+    max-width: 850px;
+    margin: 30px auto 0;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .package-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .package-container {
+        grid-template-columns: 1fr;
+    }
+
+    .package-card {
+        padding: 25px 20px;
+    }
+}
+
+/* NEW PACKAGE PRICING SECTION */
+
+.pricing-section {
+    padding: 70px 7%;
+    background: #F5F8F4;
+}
+
+.new-pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: 40px auto 0;
+    align-items: stretch;
+}
+
+.new-price-card {
+    background: white;
+    padding: 32px 25px;
+    border-radius: 15px;
+    border: 1px solid #E2EAE2;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+}
+
+.new-price-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+.price-label {
+    display: inline-block;
+    background: #EAF3EC;
+    color: #315D43;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    width: fit-content;
+    margin-bottom: 18px;
+}
+
+.new-price-card h3 {
+    color: #164B35;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.price-description {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 75px;
+}
+
+.price-amount {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    color: #315D43;
+    margin: 20px 0 0;
+}
+
+.price-currency {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.price-number {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.price-frequency {
+    color: #888;
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.new-price-card ul {
+    padding-left: 20px;
+    color: #555;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.new-price-card li::marker {
+    color: #43815B;
+}
+
+.price-button {
+    display: block;
+    margin-top: auto;
+    background: #315D43;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.price-button:hover {
+    background: #244832;
+    transform: translateY(-2px);
+}
+
+/* FEATURED PACKAGE */
+
+.popular-price {
+    border: 2px solid #43815B;
+    box-shadow: 0 8px 22px rgba(49,93,67,0.12);
+}
+
+.popular-price .price-label {
+    background: #315D43;
+    color: white;
+}
+
+/* PRICING NOTE */
+
+.new-pricing-note {
+    max-width: 850px;
+    margin: 35px auto 0;
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .new-pricing-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .new-pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .new-price-card {
+        padding: 28px 22px;
+    }
+}
+
+/* SIMPLE SERVICE ENQUIRY BANNER */
+
+.service-enquiry {
+    padding: 75px 7%;
+    text-align: center;
+    background: linear-gradient(135deg, #164B35, #43815B);
+    color: white;
+}
+
+.enquiry-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.enquiry-label {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.service-enquiry h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.service-enquiry p {
+    color: #E2EFE6;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.enquiry-button {
+    display: inline-block;
+    padding: 14px 32px;
+    background: white;
+    color: #164B35;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.enquiry-button:hover {
+    background: #DDECE0;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 650px) {
+    .service-enquiry h2 {
+        font-size: 25px;
+    }
+
+    .service-enquiry {
+        padding: 55px 6%;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+<header>
+	<div class="logo">
+    <a href="index.html">
+        <img src="logo.png"
+             alt="IDEAL House Cleaning Services">
+    </a>
+</div>
+
+
+<nav>
+	<ul>
+	<li><a href="index.html">Home</a></li>
+	<li><a href="background.html">About Us</a></li>
+	<li><a href="services.html" class="active">Services</a></li>
+	<li><a href="showcase.html">Showcase</a></li>
+	<li><a href="contact.html">Contact Us</a></li>
+	<li><a href="feedback.html">Feedback</a></li>
+	</ul>
+</nav>
+<!-- DATE AND TIME -->
+<div class="datetime">
+
+    <div id="currentDate"></div>
+
+    <div id="currentTime"></div>
+
+</div>
+</header>
+
+<section class="inner-banner services-banner">
+    <div class="inner-banner-content">
+        <h1>Our Services</h1>
+        <p>Discover the ideal cleaning solution for your home.</p>
+    </div>
+</section>
+
+<section class="services-intro">
+	<div class="section-title">
+	<h2>A Cleaner Home Starts Here</h2>
+	</div>
+	<p> At IDEAL House Cleaning Services, we provide reliable and convenient residential cleaning solutions designed to suit different household needs. Whether you need a regular home makeover or detailed cleaning session, our packages designed to make your home feel fresh, comfortable and welcoming. </p>
+
+	<p> All our packages include cleaning equipment and supplies. The number of cleaners and cleaning duration will be arranged according to the size and requirements of each property. </p>
+</section>
+
+
+<section class="all-services">
+
+    <div class="section-title">
+        <h2>Our Cleaning Packages</h2>
+        <p>Thoughtfully designed cleaning solutions for every household.</p>
+    </div>
+
+    <div class="package-container">
+
+        <!-- BASIC CLEANING -->
+        <div class="package-card">
+
+            <span class="package-label">REGULAR MAINTENANCE</span>
+
+            <div class="package-heading">
+                <h3>Basic Cleaning</h3>
+                <span class="package-number">01</span>
+            </div>
+
+            <p class="package-description">
+                Keep your home fresh, tidy and comfortable with
+                our essential everyday cleaning service.
+            </p>
+
+            <p class="package-best">
+                <strong>Best for:</strong> Regular household maintenance.
+            </p>
+
+            <div class="package-highlights">
+                <span>Floor cleaning</span>
+                <span>Dusting</span>
+                <span>Kitchen cleaning</span>
+                <span>Bathroom cleaning</span>
+            </div>
+
+            <details class="package-details" name="package-details">
+                <summary>Explore Package Details <span>＋</span></summary>
+
+                <div class="package-expanded">
+
+                    <h4>What's Included?</h4>
+                    <ul>
+                        <li>Sweeping and mopping floors</li>
+                        <li>Dusting furniture and surfaces</li>
+                        <li>Wiping tables and countertops</li>
+                        <li>Basic kitchen cleaning</li>
+                        <li>Bathroom and toilet cleaning</li>
+                        <li>Emptying rubbish bins</li>
+                        <li>General tidying</li>
+                    </ul>
+
+                    <h4>Booking Frequency</h4>
+                    <div class="frequency-tags">
+                        <span>One-off</span>
+                        <span>Weekly</span>
+                        <span>Fortnightly</span>
+                    </div>
+
+                </div>
+</details></div>
+
+
+        <!-- DEEP CLEANING -->
+        <div class="package-card featured-package">
+
+            <span class="package-label">DETAILED CLEANING</span>
+
+            <div class="package-heading">
+                <h3>Deep Cleaning</h3>
+                <span class="package-number">02</span>
+            </div>
+
+            <p class="package-description">
+                Give your home extra attention with a more
+                thorough cleaning of frequently overlooked areas.
+            </p>
+
+            <p class="package-best">
+                <strong>Best for:</strong> Occasional detailed cleaning.
+            </p>
+
+            <div class="package-highlights">
+                <span>Basic cleaning</span>
+                <span>Tile scrubbing</span>
+                <span>Grease removal</span>
+                <span>Window cleaning</span>
+            </div>
+
+            <details class="package-details" name="package-details">
+                <summary>Explore Package Details <span>＋</span></summary>
+
+                <div class="package-expanded">
+
+                    <h4>What's Included?</h4>
+                    <ul>
+                        <li>Everything included in Basic Cleaning</li>
+                        <li>Scrubbing bathroom tiles and grout</li>
+                        <li>Removing kitchen grease and buildup</li>
+                        <li>Cleaning sinks and taps</li>
+                        <li>Accessible interior window cleaning</li>
+                        <li>Cleaning corners and hard-to-reach areas</li>
+                        <li>Wiping door handles and switches</li>
+                    </ul>
+
+                    <h4>Booking Frequency</h4>
+                    <div class="frequency-tags">
+                        <span>One-off</span>
+                        <span>Weekly</span>
+                        <span>Fortnightly</span>
+                    </div>
+
+                </div>
+            </details>
+
+        </div>
+
+
+        <!-- PREMIUM CLEANING -->
+        <div class="package-card">
+
+            <span class="package-label">COMPLETE HOME CARE</span>
+
+            <div class="package-heading">
+                <h3>Premium Cleaning</h3>
+                <span class="package-number">03</span>
+            </div>
+
+            <p class="package-description">
+                Enjoy a more comprehensive cleaning experience
+                with additional attention to your home's finishing touches.
+            </p>
+
+            <p class="package-best">
+                <strong>Best for:</strong> Comprehensive home cleaning.
+            </p>
+
+            <div class="package-highlights">
+                <span>Deep cleaning</span>
+                <span>Glass panels</span>
+                <span>Cabinet cleaning</span>
+                <span>Final inspection</span>
+            </div>
+
+<details class="package-details" name="package-details">
+                <summary>Explore Package Details <span>＋</span></summary>
+
+                <div class="package-expanded">
+
+                    <h4>What's Included?</h4>
+                    <ul>
+                        <li>Everything included in Deep Cleaning</li>
+                        <li>Accessible glass panel cleaning</li>
+                        <li>Accessible ceiling fan cleaning</li>
+                        <li>Cabinet exterior cleaning</li>
+                        <li>Agreed accessible cabinet interior cleaning</li>
+                        <li>Cleaning beneath accessible furniture</li>
+                        <li>Basic bed-making and arrangement</li>
+                        <li>Final inspection and finishing touches</li>
+                    </ul>
+
+                    <h4>Booking Frequency</h4>
+                    <div class="frequency-tags">
+                        <span>One-off</span>
+                        <span>Weekly</span>
+                        <span>Fortnightly</span>
+                    </div>
+
+                </div>
+</details></div></div>
+
+    <p class="package-note">
+        All packages include cleaning equipment and supplies.
+        Booking arrangements are subject to availability and
+        the property's cleaning requirements.
+    </p>
+</section>
+
+<!-- OUR SERVICE PRICING -->
+
+<section class="pricing-section">
+
+    <div class="section-title">
+        <h2>Our Package Pricing</h2>
+        <p>
+            Choose the cleaning package that best suits
+            your home's needs and preferences.
+        </p>
+    </div>
+
+    <div class="new-pricing-container">
+
+        <!-- BASIC CLEANING -->
+        <div class="new-price-card">
+
+            <span class="price-label">ESSENTIAL CARE</span>
+
+            <h3>Basic Cleaning</h3>
+
+            <p class="price-description">
+                Essential cleaning to keep your home
+                fresh, tidy and comfortable.
+            </p>
+
+            <div class="price-amount">
+                <span class="price-currency">RM</span>
+                <span class="price-number">110</span>
+            </div>
+
+            <p class="price-frequency">Starting price / appointment</p>
+
+            <ul>
+                <li>General household cleaning</li>
+                <li>Kitchen and bathroom cleaning</li>
+                <li>Floor cleaning and dusting</li>
+                <li>General tidying</li>
+            </ul>
+
+            <a href="contact.html" class="price-button">
+                Book This Package →
+            </a>
+
+        </div>
+
+
+        <!-- DEEP CLEANING -->
+        <div class="new-price-card popular-price">
+
+            <span class="price-label">DETAILED CARE</span>
+
+            <h3>Deep Cleaning</h3>
+
+            <p class="price-description">
+                Thorough cleaning with extra attention
+                to overlooked areas.
+            </p>
+
+            <div class="price-amount">
+                <span class="price-currency">RM</span>
+                <span class="price-number">350</span>
+            </div>
+
+            <p class="price-frequency">Starting price / appointment</p>
+
+            <ul>
+                <li>Everything in Basic Cleaning</li>
+                <li>Bathroom tile and grout cleaning</li>
+                <li>Kitchen grease removal</li>
+                <li>Accessible window cleaning</li>
+            </ul>
+
+            <a href="contact.html" class="price-button">
+                Book This Package →
+            </a>
+
+        </div>
+
+
+        <!-- PREMIUM CLEANING -->
+        <div class="new-price-card">
+
+            <span class="price-label">COMPLETE CARE</span>
+
+            <h3>Premium Cleaning</h3>
+
+            <p class="price-description">
+                A comprehensive cleaning experience
+                with additional finishing touches.
+            </p>
+
+            <div class="price-amount">
+                <span class="price-currency">RM</span>
+                <span class="price-number">420</span>
+            </div>
+
+            <p class="price-frequency">Starting price / appointment</p>
+
+            <ul>
+                <li>Everything in Deep Cleaning</li>
+                <li>Accessible glass panel cleaning</li>
+                <li>Cabinet cleaning</li>
+                <li>Accessible ceiling fan cleaning</li>
+                <li>Final inspection</li>
+            </ul>
+
+            <a href="contact.html" class="price-button">
+                Book This Package →
+            </a>
+
+        </div>
+
+    </div>
+
+    <p class="new-pricing-note">
+        All prices are estimated starting rates per appointment.
+        Final pricing may vary depending on the property's
+        condition, cleaning requirements, number of cleaners
+        and service duration. Please contact us for confirmation.
+    </p>
+
+</section>
+
+<!-- BOOKING AND SERVICE SCHEDULE -->
+
+<section class="booking-schedule">
+
+<div class="section-title">
+	<h2>Our Booking & Service Schedule</h2>
+        <p>
+            Enjoy flexible cleaning arrangements designed to
+            accommodate your household's schedule.
+        </p>
+</div>
+
+    <div class="schedule-container">
+
+        <!-- SERVICE HOURS -->
+<div class="schedule-card">
+<div class="schedule-icon">◷</div>
+
+	<h3>Available Service Hours</h3>
+
+<div class="schedule-details">
+	<p><strong>Morning</strong></p>
+	<p>8:00 AM – 12:00 PM</p>
+
+	<p><strong>Afternoon</strong></p>
+	<p>1:00 PM – 5:00 PM</p>
+
+	<p><strong>Evening</strong></p>
+	<p>6:00 PM – 8:00 PM</p>
+</div></div>
+
+
+        <!-- CLEANING TEAM -->
+<div class="schedule-card">
+
+<div class="schedule-icon">♧</div>
+
+	<h3>Cleaning Team & Duration</h3>
+
+<div class="schedule-details">
+
+	<p><strong>Option 1</strong></p>
+	<p>1 Cleaner × 4 Hours</p>
+
+	<p><strong>Option 2</strong></p>
+	<p>2 Cleaners × 2 Hours</p>
+
+	<p class="schedule-note">
+	The number of cleaners and session duration
+	may vary depending on property size and
+	cleaning requirements.
+</p></div></div>
+
+
+        <!-- SERVICE ARRANGEMENT -->
+<div class="schedule-card">
+
+<div class="schedule-icon">▣</div>
+
+	<h3>Booking Arrangements</h3>
+
+<div class="schedule-details">
+
+	<p><strong>One-off</strong></p>
+	<p>Single cleaning appointment.</p>
+
+	<p><strong>Weekly</strong></p>
+	<p>One appointment every week.</p>
+
+	<p><strong>Fortnightly</strong></p>
+	<p>One appointment every two weeks.</p>
+
+</div></div></div>
+
+    <p class="schedule-reminder">
+        All appointments are subject to availability.
+        Customers may contact our team to discuss their
+        preferred service hours and cleaning arrangements.
+    </p>
+
+</section>
+
+
+<!-- NOT SURE WHICH PACKAGE TO CHOOSE BANNER -->
+<section class="service-enquiry">
+
+    <div class="enquiry-content">
+
+        <span class="enquiry-label">WE ARE HERE TO HELP</span>
+
+        <h2>Not Sure Which Package to Choose?</h2>
+
+        <p>
+            Every home has different cleaning needs.
+            Let us help you find the right cleaning
+            package for your home.
+        </p>
+
+        <a href="https://www.instagram.com/accounts/login/?hl=en"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="enquiry-button">
+            Contact Us Today →
+        </a>
+
+    </div>
+
+</section>
+
+<!-- BACKGROUND MUSIC PLAYER -->
+
+<div class="music-player">
+<audio id="backgroundMusic" loop>
+	<source src="ideal.mp3"
+		type="audio/mpeg">
+	</audio>
+<button id="musicToggle"
+	class="music-button"
+	onclick="toggleMusic()">
+<span id="musicIcon">▶</span>
+<span id="musicText">Play Music</span>
+</button></div>
+
+<!--Footer-->
+<footer>
+	<h2> IDEAL HOUSE CLEANING SERVICES</h2>
+	<p> A Cleaner Home, An Ideal House, A Happier Life.</p>
+
+	<div class="footer-links">
+		<a href="index.html">Home</a>
+		<a href="background.html">About Us</a>
+		<a href="showcase.html">Showcase</a>
+		<a href="contact.html">Contact Us</a>
+		<a href="feedback.html">Feedback</a>
+	</div>
+
+	<p class="copyright">
+	© 2026 IDEAL Services. Developed by Nur Balqis, Sharifah Aleesha, Nina Yasmin. All rights reserved.</p>
+	<p>The website is developed to fulfill the requirement of IMD318.</p>
+</footer>
+
+<script>
+// BACKGROUND MUSIC FUNCTION
+
+const backgroundMusic =
+    document.getElementById("backgroundMusic");
+
+const musicToggle =
+    document.getElementById("musicToggle");
+
+const musicIcon =
+    document.getElementById("musicIcon");
+
+const musicText =
+    document.getElementById("musicText");
+
+
+async function toggleMusic() {
+
+    if (backgroundMusic.paused) {
+
+        try {
+
+            await backgroundMusic.play();
+
+            musicIcon.textContent = "Ⅱ";
+            musicText.textContent = "Pause Music";
+
+            musicToggle.setAttribute("aria-pressed", "true");
+
+        } catch (error) {
+
+            musicText.textContent = "Try Again";
+
+        }
+
+    } else {
+
+        backgroundMusic.pause();
+
+        musicIcon.textContent = "▶";
+        musicText.textContent = "Play Music";
+
+        musicToggle.setAttribute("aria-pressed", "false");
+    }
+} </script>
+
+
+<script>
+// LIVE DATE AND TIME
+
+function updateDateTime() {
+
+    const now = new Date();
+
+    const date = now.toLocaleDateString("en-MY", {
+        timeZone: "Asia/Kuching",
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+    });
+
+    const time = now.toLocaleTimeString("en-MY", {
+        timeZone: "Asia/Kuching",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+    });
+
+    document.getElementById("currentDate").textContent = date;
+
+    document.getElementById("currentTime").textContent = time;
+}
+
+updateDateTime();
+
+setInterval(updateDateTime, 1000);
+</script>
+
+</body>
+</html>

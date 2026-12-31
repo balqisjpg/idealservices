@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Showcase | IDEAL House Cleaning Services </title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/gif" href="icon.gif">
+
+ <style>
+
+        /* SHOWCASE BANNER */
+        .showcase-banner {
+            background-image: url("images/showcase-banner.jpg");
+        }
+
+        /* INTRODUCTION */
+        .showcase-intro {
+            text-align: center;
+            padding: 65px 8% 30px;
+        }
+
+        .showcase-intro p {
+            max-width: 750px;
+            margin: 15px auto;
+            color: #666;
+        }
+
+        /* BEFORE AND AFTER SECTION */
+        .before-after-section {
+            padding: 40px 8% 80px;
+            background: #f8faf7;
+        }
+
+        .before-after-container {
+            max-width: 1150px;
+            margin: 40px auto 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        /* COMPARISON CARD */
+        .comparison-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .comparison-card:hover {
+            transform: translateY(-6px);
+        }
+
+        /* TWO IMAGES SIDE BY SIDE */
+        .comparison-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3px;
+        }
+
+        .comparison-images div {
+            position: relative;
+            height: 230px;
+            overflow: hidden;
+        }
+
+        .comparison-images img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .comparison-images img:hover {
+            transform: scale(1.05);
+        }
+
+        /* IMAGE LABELS */
+        .image-label {
+            position: absolute;
+            bottom: 12px;
+            left: 12px;
+            padding: 7px 13px;
+            border-radius: 4px;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .before-label {
+            background: #777;
+        }
+
+        .after-label {
+            background: #315d43;
+        }
+
+        /* CARD DESCRIPTION */
+        .comparison-info {
+            padding: 22px;
+        }
+
+        .comparison-info h3 {
+            color: #315d43;
+            margin-bottom: 8px;
+        }
+
+        .comparison-info p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .package-tag {
+            display: inline-block;
+            background: #e8f0e9;
+            color: #315d43;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        /* VIDEO SHOWCASE */
+        .video-section {
+            padding: 75px 8%;
+            text-align: center;
+            background: white;
+        }
+
+        .video-section > p {
+            color: #666;
+            margin: 12px auto 35px;
+        }
+
+        .video-container {
+            max-width: 1000px;
+            margin: 35px auto 0;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .video-card {
+            background: #f8faf7;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            text-align: left;
+        }
+
+        .video-card video {
+            width: 100%;
+            display: block;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            background: #222;
+        }
+
+        .video-info {
+            padding: 20px;
+        }
+
+        .video-info h3 {
+            color: #315d43;
+            margin-bottom: 8px;
+        }
+
+        .video-info p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* CLOSING BANNER */
+        .showcase-cta {
+            padding: 70px 8%;
+            text-align: center;
+            background: #315d43;
+            color: white;
+        }
+
+        .showcase-cta h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .showcase-cta p {
+            margin-bottom: 25px;
+        }
+
+        .showcase-cta .btn {
+            background: white;
+            color: #315d43;
+        }
+
+        .showcase-cta .btn:hover {
+            background: #e8f0e9;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+
+            .before-after-container,
+            .video-container {
+                grid-template-columns: 1fr;
+            }
+
+            .comparison-images div {
+                height: 190px;
+            }
+
+            .showcase-cta h2 {
+                font-size: 24px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+	<div class="logo">
+    <a href="index.html">
+        <img src="logo.png"
+             alt="IDEAL House Cleaning Services">
+    </a>
+</div>
+
+
+<nav>
+<ul>
+	<li><a href="index.html">Home</a></li>
+	<li><a href="background.html">About Us</a></li>
+	<li><a href="services.html">Services</a></li>
+	<li><a href="showcase.html"class="active">Showcase</a></li>
+	<li><a href="contact.html">Contact Us</a></li>
+	<li><a href="feedback.html">Feedback</a></li>
+</ul>
+</nav>
+<!-- DATE AND TIME -->
+<div class="datetime">
+
+    <div id="currentDate"></div>
+
+    <div id="currentTime"></div>
+
+</div>
+</header>
+
+<section class="inner-banner about-banner">
+    <div class="inner-banner-content">
+        <h1>The Cleaning Results</h1>
+        <p>Discover the difference of before and after the IDEAL house cleaning services</p>
+    </div>
+</section>
+
+<section class="showcase-intro">
+	<h2 class="section-title">A Cleaner Home, An Ideal House, A Better Living</h2>
+	<p> At IDEAL House Cleaning Services, we believe that every home deserves a clean, comfortable and welcoming environment. Explore our cleaning transformations and see how our services can refresh your living space. </p>
+</section>
+
+<section class="before-after-section">
+
+<div class="section-title">
+	<h2>Before & After</h2>
+	<p>See the transformation of different spaces in a home.</p>
+</div>
+
+<div class="before-after-container">
+
+<!-- LIVING ROOM -->
+<div class="comparison-card">
+<div class="comparison-images">
+<div>
+	<img src="livingroombfr.jpg"
+	alt="Living room before cleaning"
+onclick="openLightbox(this)">
+<span class="image-label before-label">
+	BEFORE
+</span></div>
+
+<div>
+	<img src="livingroomafter.jpg"
+	alt="Living room after cleaning"
+onclick="openLightbox(this)">
+<span class="image-label after-label">
+	AFTER
+</span></div>
+</div>
+
+<div class="comparison-info">
+	<h3>Living Room Transformation</h3>
+<span class="package-tag">Basic Cleaning</span>
+</div></div>
+
+<!-- KITCHEN -->
+<div class="comparison-card">
+<div class="comparison-images">
+	<div>
+	<img src="kitchen1bfr.jpg"
+	alt="Kitchen before cleaning"
+onclick="openLightbox(this)">
+<span class="image-label before-label">
+	BEFORE
+</span></div>
+
+	<div>
+	<img src="kitchen1after.jpg"
+	alt="Kitchen after cleaning"
+onclick="openLightbox(this)">
+<span class="image-label after-label">
+	AFTER
+</span></div>
+</div>
+
+<div class="comparison-info">
+	<h3>Kitchen Transformation</h3>
+<span class="package-tag">Deep Cleaning</span>
+</div></div>
+
+<!-- BATHROOM -->
+<div class="comparison-card">
+<div class="comparison-images">
+	<div>
+	<img src="tandasafter.jpg"
+	alt="Bathroom before cleaning"
+onclick="openLightbox(this)">
+<span class="image-label before-label">
+	BEFORE
+</span></div>
+
+	<div>
+	<img src="tandasbfr.jpg"
+	alt="Bathroom after cleaning"
+onclick="openLightbox(this)">
+<span class="image-label after-label">
+	AFTER
+</span></div>
+</div>
+
+<div class="comparison-info">
+	<h3>Bathroom Transformation</h3>
+<span class="package-tag">Deep Cleaning</span>
+</div></div>
+
+<!-- BEDROOM -->
+<div class="comparison-card">
+<div class="comparison-images">
+	<div>
+	<img src="roombfr.jpg"
+	alt="Bedroom before cleaning"
+onclick="openLightbox(this)">
+<span class="image-label before-label">
+	BEFORE
+</span></div>
+
+	<div>
+	<img src="roomafter.jpg"
+	alt="Bedroom after cleaning"
+onclick="openLightbox(this)">
+<span class="image-label after-label">
+	AFTER
+</span></div>
+</div>
+
+<div class="comparison-info">
+	<h3>Bedroom Transformation</h3>
+<span class="package-tag">Premium Cleaning</span>
+</div></div>
+</div>
+</section>
+
+<section class="video-section">
+<div class="section-title">
+	<h2>Our Cleaning in Action</h2>
+</div>
+	<p>
+            Take a closer look at our cleaning process and the care we put into every space.</p>
+
+<div class="video-container">
+
+<!-- VIDEO 1 -->
+<div class="video-card">
+
+<video controls poster="images/video-cover-1.jpg">
+	<source src="cleaning.mp4"
+	type="video/mp4">
+		Your browser does not support the video element.
+</video>
+
+<div class="video-info">
+	<h3>Our Cleaning Process</h3>
+</div></div>
+
+<!-- VIDEO 2 -->
+<div class="video-card">
+
+<video controls poster="images/video-cover-2.jpg">
+	<source src="cleaning1.mp4"
+	type="video/mp4">
+		Your browser does not support the video element.
+</video>
+
+<div class="video-info">
+	<h3>Cleaning Highlights</h3>
+</div></div>
+</div></section>
+
+<!-- CALL TO ACTION -->
+<section class="showcase-cta">
+	<h2>Ready for a Cleaner Home?</h2>
+	<p>Let IDEAL House Cleaning Services help you create a fresher and more comfortable living space.</p>
+	<a href="contact.html" class="btn">
+		Contact Us Today
+	</a>
+</section>
+
+<!-- BACKGROUND MUSIC PLAYER -->
+
+<div class="music-player">
+<audio id="backgroundMusic" loop>
+	<source src="ideal.mp3"
+		type="audio/mpeg">
+	</audio>
+<button id="musicToggle"
+	class="music-button"
+	onclick="toggleMusic()">
+<span id="musicIcon">▶</span>
+<span id="musicText">Play Music</span>
+</button></div>
+
+
+<!-- IMAGE SLIDER LIGHTBOX -->
+
+<div class="image-lightbox" id="imageLightbox">
+
+    <!-- CLOSE BUTTON -->
+    <button class="lightbox-close"
+            onclick="closeLightbox()"
+            aria-label="Close gallery">
+        &times;
+    </button>
+
+    <!-- PREVIOUS IMAGE -->
+    <button class="lightbox-arrow lightbox-prev"
+            onclick="changeImage(-1)"
+            aria-label="Previous image">
+        &#10094;
+    </button>
+
+    <!-- ENLARGED IMAGE -->
+    <img id="lightboxImage"
+         class="lightbox-image"
+         src=""
+         alt="Showcase photograph">
+
+    <!-- NEXT IMAGE -->
+    <button class="lightbox-arrow lightbox-next"
+            onclick="changeImage(1)"
+            aria-label="Next image">
+        &#10095;
+    </button>
+
+    <!-- IMAGE COUNTER -->
+    <div class="lightbox-counter" id="lightboxCounter">
+        1 / 8
+    </div>
+
+</div>
+
+
+<!--Footer-->
+<footer>
+	<h2> IDEAL HOUSE CLEANING SERVICES</h2>
+	<p> A Cleaner Home, An Ideal House, A Happier Life.</p>
+
+	<div class="footer-links">
+		<a href="index.html">Home</a>
+		<a href="background.html">About Us</a>
+		<a href="services.html">Services</a>
+		<a href="contact.html">Contact Us</a>
+		<a href="feedback.html">Feedback</a>
+	</div>
+
+	<p class="copyright">
+	© 2026 IDEAL Services. Developed by Nur Balqis, Sharifah Aleesha, Nina Yasmin. All rights reserved.</p>
+	<p>The website is developed to fulfill the requirement of IMD318.</p>
+</footer>
+
+<script>
+
+// BACKGROUND MUSIC FUNCTION
+
+const backgroundMusic =
+    document.getElementById("backgroundMusic");
+
+const musicToggle =
+    document.getElementById("musicToggle");
+
+const musicIcon =
+    document.getElementById("musicIcon");
+
+const musicText =
+    document.getElementById("musicText");
+
+async function toggleMusic() {
+    if (backgroundMusic.paused) {
+        try {
+            await backgroundMusic.play();
+
+            musicIcon.textContent = "Ⅱ";
+            musicText.textContent = "Pause Music";
+            musicToggle.setAttribute("aria-pressed", "true");
+} catch (error) {
+            musicText.textContent = "Try Again";}
+    } else {
+backgroundMusic.pause();
+        musicIcon.textContent = "▶";
+        musicText.textContent = "Play Music";
+        musicToggle.setAttribute("aria-pressed", "false");
+    }
+} </script>
+
+<script>
+
+// =================================
+// SHOWCASE IMAGE SLIDER
+// =================================
+
+let currentImageIndex = 0;
+
+// Collect all Before and After images
+const showcaseImages = Array.from(
+    document.querySelectorAll(".comparison-images img")
+);
+
+const lightbox = document.getElementById("imageLightbox");
+
+const lightboxImage = document.getElementById("lightboxImage");
+
+const lightboxCounter = document.getElementById("lightboxCounter");
+
+
+// OPEN IMAGE
+function openLightbox(image) {
+
+    currentImageIndex = showcaseImages.indexOf(image);
+
+    if (currentImageIndex === -1) return;
+
+    showImage();
+
+    lightbox.classList.add("show");
+
+    document.body.style.overflow = "hidden";
+
+}
+
+
+// DISPLAY IMAGE
+function showImage() {
+
+    const selectedImage = showcaseImages[currentImageIndex];
+
+    lightboxImage.src = selectedImage.src;
+
+    lightboxImage.alt = selectedImage.alt;
+
+    lightboxCounter.textContent =
+        (currentImageIndex + 1) + " / " + showcaseImages.length;
+
+}
+
+
+// NEXT AND PREVIOUS IMAGE
+function changeImage(direction) {
+
+    currentImageIndex += direction;
+
+    if (currentImageIndex >= showcaseImages.length) {
+        currentImageIndex = 0;
+    }
+
+    if (currentImageIndex < 0) {
+        currentImageIndex = showcaseImages.length - 1;
+    }
+
+    showImage();
+
+}
+
+
+// CLOSE IMAGE
+function closeLightbox() {
+
+    lightbox.classList.remove("show");
+
+    document.body.style.overflow = "";
+
+}
+
+
+// CLICK OUTSIDE TO CLOSE
+lightbox.addEventListener("click", function(event) {
+
+    if (event.target === lightbox) {
+        closeLightbox();
+    }
+
+});
+
+
+// KEYBOARD CONTROLS
+document.addEventListener("keydown", function(event) {
+
+    if (!lightbox.classList.contains("show")) return;
+
+    if (event.key === "ArrowRight") {
+        changeImage(1);
+    }
+
+    if (event.key === "ArrowLeft") {
+        changeImage(-1);
+    }
+
+    if (event.key === "Escape") {
+        closeLightbox();
+    }
+
+});
+
+
+// MOBILE SWIPE
+let touchStartX = 0;
+
+lightbox.addEventListener("touchstart", function(event) {
+
+    touchStartX = event.changedTouches[0].screenX;
+
+}, { passive: true });
+
+
+lightbox.addEventListener("touchend", function(event) {
+
+    const touchEndX = event.changedTouches[0].screenX;
+
+    const difference = touchStartX - touchEndX;
+
+    if (Math.abs(difference) > 50) {
+
+        if (difference > 0) {
+            changeImage(1);
+        } else {
+            changeImage(-1);
+        }
+
+    }
+
+}, { passive: true });
+
+</script>
+
+<script>
+// LIVE DATE AND TIME
+
+function updateDateTime() {
+
+    const now = new Date();
+
+    const date = now.toLocaleDateString("en-MY", {
+        timeZone: "Asia/Kuching",
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+    });
+
+    const time = now.toLocaleTimeString("en-MY", {
+        timeZone: "Asia/Kuching",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+    });
+
+    document.getElementById("currentDate").textContent = date;
+
+    document.getElementById("currentTime").textContent = time;
+}
+
+updateDateTime();
+
+setInterval(updateDateTime, 1000);
+</script>
+
+</body>
+</html>

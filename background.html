@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About Us | IDEAL House Cleaning Services </title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/gif" href="icon.gif">
+</head>
+
+<body>
+
+<header>
+	<div class="logo">
+    <a href="index.html">
+        <img src="logo.png"
+             alt="IDEAL House Cleaning Services">
+    </a>
+</div>
+
+
+<nav>
+<ul>
+	<li><a href="index.html">Home</a></li>
+	<li><a href="background.html" class="active">About Us</a></li>
+	<li><a href="services.html">Services</a></li>
+	<li><a href="showcase.html">Showcase</a></li>
+	<li><a href="contact.html">Contact Us</a></li>
+	<li><a href="feedback.html">Feedback</a></li>
+</ul>
+</nav>
+<!-- DATE AND TIME -->
+<div class="datetime">
+
+    <div id="currentDate"></div>
+
+    <div id="currentTime"></div>
+
+</div>
+</header>
+
+<section class="inner-banner about-banner">
+    <div class="inner-banner-content">
+        <h1>About Us</h1>
+        <p>Aims to create cleaner houses and happier living environments, one space at a time.</p>
+    </div>
+</section>
+
+
+<section class="about-page">
+	<div class="about-page-image">
+		<img src="logoideal.png"
+		alt="Beautiful and clean home interior">
+	</div>
+
+<div class="about-page-text">
+	<h4>THE BACKGROUND OF IDEAL HOUSE CLEANING</h4>
+	<h2>Who We Are</h2>
+	<p> Ideal House Cleaning Services is a cleaning service dedicated to help households maintain a clean, comfortable and welcoming living spaces, despite their busy schedules.</p>
+	
+	<p>We understand that maintaining a spotless home can be challenging with busy daily schedules. Therefore, we aim to provide a convenient, reliable and affordable cleaning solutions that suit different household needs.</p>
+
+	<p>The primary goal is to make every home become a lively, cleaner and enjoyable place to live.</p>
+</div>
+</section>
+
+<section class="our-story">
+<div class="story-content">
+	<h4>OUR STORY</h4>
+	<h2>The Beginning of IDEAL</h2>
+
+<p> IDEAL House Cleaning Services was established in 2026 with the idea that everyone  deserves to enjoy a clean and comfortable home.</p>
+
+<p>Cleaning the house is not an easy task since it is time-consuming, requires extra effort and attention to detail to ensure every corner in the house are properly cleaned.
+The cleanliness of a house is an essential to create a healthy and fresh environment within the house and the people that lives in the house as well. 
+Thus, we want to make a household maintenance easier and convenient for our customers.</p>
+</div>
+</section>
+
+<section class="founders">
+<div class="section-title">
+
+<h2>Meet Our Founders</h2>
+<p>Three founders, one vision - to create a cleaner home, ideal house and happier living spaces.</p>
+</div>
+
+<div class="founders-container">
+
+<div class="founder-card">
+<div class="founder-image">
+	<img src="Yasmin.jpeg"
+	alt="Nina Yasmin">
+</div>
+
+	<h3>Nina Yasmin Binti Marzulino</h3>
+	<span class="founder-position">Chief Executive Officer (CEO)</span>
+</div>
+
+<div class="founder-card">
+<div class="founder-image">
+	<img src="balqis.jpeg"
+	alt="Nur Balqis">
+</div>
+
+	<h3>Nur Balqis Binti Noor Hasan</h3>
+	<span class="founder-position">Chief Operating Officer (COO)</span>
+</div>
+
+<div class="founder-card">
+<div class="founder-image">
+	<img src="aleesha.jpeg"
+	alt="Sharifah Aleesha">
+</div>
+
+	<h3>Sharifah Aleesha Binti Wan Roslan Esmanto</h3>
+	<span class="founder-position">Chief Marketing Officer (CMO)</span></div></div>
+</section>
+
+<section class="mission-vision">
+<div class="section-title">
+	<h2>Our Mission & Vision</h2>
+	<p> The principles that guide our cleaning services.</p>
+</div>
+
+<div class="mv-container">
+
+<div class="mv-card">
+<div class="mv-icon">✧</div>
+
+	<h3>Our Mission</h3>
+	<p>To provide reliable, quality and affordable house cleaning services while ensuring customer satisfaction and creating cleaner living environment.</p>
+</div>
+
+<div class="mv-card">
+<div class="mv-icon">✧</div>
+
+	<h3>Our Vision</h3>
+	<p>To become a trusted cleaning service recognised for quality, professionalism and commitment to maintain cleaner and healthier homes.</p>
+</div></div>
+</section>
+
+<section class="contact-banner">
+	<h2>Makeover Your House!</h2>
+	<p>Discover how IDEAL can help make your home cleaner and comfortable.</p>
+	<a href="services.html" class="btn">
+	Explore Our Services</a>
+</section>
+
+<!-- BACKGROUND MUSIC PLAYER -->
+
+<div class="music-player">
+<audio id="backgroundMusic" loop>
+	<source src="ideal.mp3"
+		type="audio/mpeg">
+	</audio>
+<button id="musicToggle"
+	class="music-button"
+	onclick="toggleMusic()">
+<span id="musicIcon">▶</span>
+<span id="musicText">Play Music</span>
+</button></div>
+
+<!--Footer-->
+<footer>
+	<h2> IDEAL HOUSE CLEANING SERVICES</h2>
+	<p> A Cleaner Home, An Ideal House, A Happier Life.</p>
+
+	<div class="footer-links">
+		<a href="index.html">Home</a>
+		<a href="services.html">Services</a>
+		<a href="showcase.html">Showcase</a>
+		<a href="contact.html">Contact Us</a>
+		<a href="feedback.html">Feedback</a>
+	</div>
+
+	<p class="copyright">
+	© 2026 IDEAL Services. Developed by Nur Balqis, Sharifah Aleesha, Nina Yasmin. All rights reserved.</p>
+	<p>The website is developed to fulfill the requirement of IMD318.</p>
+</footer>
+
+<script>
+
+// BACKGROUND MUSIC FUNCTION
+
+const backgroundMusic =
+    document.getElementById("backgroundMusic");
+
+const musicToggle =
+    document.getElementById("musicToggle");
+
+const musicIcon =
+    document.getElementById("musicIcon");
+
+const musicText =
+    document.getElementById("musicText");
+
+
+async function toggleMusic() {
+
+    if (backgroundMusic.paused) {
+
+        try {
+
+            await backgroundMusic.play();
+
+            musicIcon.textContent = "Ⅱ";
+            musicText.textContent = "Pause Music";
+
+            musicToggle.setAttribute("aria-pressed", "true");
+
+        } catch (error) {
+
+            musicText.textContent = "Try Again";
+
+        }
+
+    } else {
+
+        backgroundMusic.pause();
+
+        musicIcon.textContent = "▶";
+        musicText.textContent = "Play Music";
+
+        musicToggle.setAttribute("aria-pressed", "false");
+    }
+} </script>
+
+<script>
+// LIVE DATE AND TIME
+
+function updateDateTime() {
+
+    const now = new Date();
+
+    const date = now.toLocaleDateString("en-MY", {
+        timeZone: "Asia/Kuching",
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+    });
+
+    const time = now.toLocaleTimeString("en-MY", {
+        timeZone: "Asia/Kuching",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+    });
+
+    document.getElementById("currentDate").textContent = date;
+
+    document.getElementById("currentTime").textContent = time;
+}
+
+updateDateTime();
+
+setInterval(updateDateTime, 1000);
+</script>
+
+</body>
+</html>
